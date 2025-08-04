@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nossa Calculadora 💕</title>
+  <style>
+    body {
+      background: #000;
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      color: white;
+    }
+    input {
+      padding: 10px;
+      font-size: 20px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 20px;
+      margin-left: 10px;
+      border-radius: 8px;
+      background: #ff66b2;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+    .message {
+      margin-top: 20px;
+      color: #ff66b2;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Calculadora do Amor ❤️</h1>
+  <p>Digite sua combinação especial:</p>
+  <input type="text" id="codeInput" placeholder="Oi <3" />
+  <button onclick="checkCode()">Enviar</button>
+  <div class="message" id="messageBox"></div>
+
+  <script>
+    function checkCode() {
+      const input = document.getElementById('codeInput').value.trim().toUpperCase();
+      const messageBox = document.getElementById('messageBox');
+
+      if (input === 'J+M') {
+        window.location.href = "surpresa.html";
+      } else {
+        messageBox.textContent = "Hmm... tenta de novo, meu amor!";
+      }
+    }
+  </script>
+</body>
+</html>

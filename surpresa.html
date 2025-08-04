@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Para o Amor da Minha Vida 💘</title>
+  <style>
+    @font-face {
+      font-family: 'Nexa';
+      src: url('Nexa-Light.woff2') format('woff2'),
+           url('Nexa-Light.woff') format('woff');
+      font-weight: 300;
+    }
+    @font-face {
+      font-family: 'Nexa';
+      src: url('Nexa-Bold.woff2') format('woff2'),
+           url('Nexa-Bold.woff') format('woff');
+      font-weight: 700;
+    }
+    @font-face {
+      font-family: 'HeartsSalad';
+      src: url('HeartsSalad.ttf') format('truetype');
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      width: 100%;
+      background: black;
+      font-family: 'Nexa', sans-serif;
+      color: white;
+      overflow-y: auto;
+    }
+
+    #bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      filter: brightness(0.5);
+    }
+
+    .container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .content {
+      max-width: 800px;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+      font-weight: 700;
+      color: #FF0000;
+    }
+
+    p {
+      font-size: 22px;
+      margin-top: 10px;
+      animation: fadeIn 2s ease-in;
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 15px 30px;
+      font-size: 20px;
+      background-color: rgba(255, 255, 255, 0.2);
+      border: 2px solid #fff;
+      color: #fff;
+      cursor: pointer;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .btn-transparente {
+      margin-top: 20px;
+      padding: 15px 30px;
+      font-size: 20px;
+      background: transparent;
+      color: white;
+      border: 2px solid white;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn-transparente:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .hidden-card {
+      display: none;
+      margin-top: 30px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 10px;
+      backdrop-filter: blur(6px);
+      font-size: 20px;
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    .bold {
+      font-weight: 700;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <video autoplay muted loop id="bg-video">
+    <source src="fundo.mp4" type="video/mp4">
+    Seu navegador não suporta vídeo de fundo.
+  </video>
+
+  <div class="container">
+    <div class="content">
+      <h1>J + M</h1>
+      <p>Você é a <span class="bold">LUZ</span> que ilumina os meus dias, o meu <span class="bold">REFÚGIO</span> e a razão do meu <span class="bold">SORRISO</span>.</p>
+
+      <!-- BOTÃO NOVO COM FUNDO TRANSPARENTE -->
+      <button class="btn-transparente" onclick="revelarCarta()">CLIQUE AQUI</button>
+
+      <!-- BOTÃO ORIGINAL (opcional, pode remover se quiser só um botão) -->
+      <!-- <button class="btn" onclick="revelarCarta()">Clique para ler minha carta</button> -->
+
+      <div class="hidden-card" id="carta">
+        Eu quero te dizer que <span class="bold">eu te amo</span>, que sou <span class="bold">grata</span> pelo nosso relacionamento, pelo nosso convívio, por você.<br><br>
+
+        Em meios de <span class="bold">turbilhões</span>, de estresse, de ódio, de brigas, de ameaças, de quase términos, de lágrimas, de decepções, de insultos, de gritarias, <span class="bold">nós estamos aqui</span>... Nosso amor <span class="bold">sobreviveu a cada obstáculo</span>.<br>
+        Apesar de meios a tantos nãos, escolhemos dizer <span class="bold">sim</span> mutualmente.<br><br>
+
+        <span class="bold">Sim</span>, foi a resposta que lhe dei no dia <span class="bold">8 de fevereiro de 2024</span>, quando aceitei a proposta de viver ao seu lado <span class="bold">eternamente</span>.<br><br>
+
+        Sabe, no meu coração, sinto que essa resposta <span class="bold">nunca mudou</span>...<br>
+        <span class="bold">Eu te quero</span> cada dia mais, <span class="bold">eu te amo</span> cada dia mais.<br>
+        Meu amor cada vez mais toma espaço da minha razão.<br>
+        Eu digo <span class="bold">sim</span> todos os dias para você,<br>
+        e quero dizer <span class="bold">sins</span> a você enquanto meu coração bater.<br><br>
+
+        Embora muitas palavras que te magoaram tenham sido ditas,<br>
+        hoje quero expressar que realmente <span class="bold">sinto</span>.<br>
+        Você é o <span class="bold">motivo</span> de estar aqui, vivendo,<br>
+        mesmo me arrastando, mesmo me lastimando,<br>
+        a <span class="bold">força</span> que tenho para me manter aqui é <span class="bold">você</span>.<br><br>
+
+        E, amor, <span class="bold">quero viver o quanto for possível</span> se for para viver ao <span class="bold">seu lado</span>!<br><br>
+
+        Estou escrevendo de <span class="bold">coração</span>, de minha essência, da Jéssica que somente você é capaz de enxergar, de trazer lá... Somente sua.<br><br>
+
+        <span class="bold">Te amo.</span><br><br>
+        Com amor,<br><span class="bold">Jéssica. ❤</span>
+      </div>
+    </div>
+  </div>
+
+  <audio autoplay loop>
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function revelarCarta() {
+      const carta = document.getElementById('carta');
+      carta.style.display = 'block';
+      carta.scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
